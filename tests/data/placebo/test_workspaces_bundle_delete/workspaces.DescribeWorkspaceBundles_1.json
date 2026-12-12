@@ -1,0 +1,46 @@
+{
+    "status_code": 200,
+    "data": {
+        "Bundles": [
+            {
+                "BundleId": "wsb-5h1tv4m06",
+                "Name": "c7ntest-2",
+                "Owner": "644160558196",
+                "Description": "testing",
+                "ImageId": "wsi-8ty9127vz",
+                "RootStorage": {
+                    "Capacity": "80"
+                },
+                "UserStorage": {
+                    "Capacity": "10"
+                },
+                "ComputeType": {
+                    "Name": "VALUE"
+                },
+                "LastUpdatedTime": {
+                    "__class__": "datetime",
+                    "year": 2026,
+                    "month": 6,
+                    "day": 30,
+                    "hour": 1,
+                    "minute": 21,
+                    "second": 13,
+                    "microsecond": 687000
+                },
+                "CreationTime": {
+                    "__class__": "datetime",
+                    "year": 2026,
+                    "month": 6,
+                    "day": 30,
+                    "hour": 1,
+                    "minute": 21,
+                    "second": 13,
+                    "microsecond": 687000
+                },
+                "State": "AVAILABLE",
+                "BundleType": "REGULAR"
+            }
+        ],
+        "ResponseMetadata": {}
+    }
+}

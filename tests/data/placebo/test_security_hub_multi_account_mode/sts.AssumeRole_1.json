@@ -1,0 +1,35 @@
+{
+    "status_code": 200,
+    "data": {
+        "Credentials": {
+            "AccessKeyId": "AKIAIOSFODNN7EXAMPLE",
+            "SecretAccessKey": "EXAMPLE",
+            "SessionToken": "EXAMPLE",
+            "Expiration": {
+                "__class__": "datetime",
+                "year": 2020,
+                "month": 1,
+                "day": 15,
+                "hour": 21,
+                "minute": 13,
+                "second": 8,
+                "microsecond": 0
+            }
+        },
+        "AssumedRoleUser": {
+            "AssumedRoleId": "AROAIS6DAH72KKDTPRAXA:CustodianTest",
+            "Arn": "arn:aws:sts::644160558196:assumed-role/CustodianGuardDuty/CustodianTest"
+        },
+        "ResponseMetadata": {
+            "RequestId": "725dd3a7-37d3-11ea-bd96-29aca0018fe3",
+            "HTTPStatusCode": 200,
+            "HTTPHeaders": {
+                "x-amzn-requestid": "725dd3a7-37d3-11ea-bd96-29aca0018fe3",
+                "content-type": "text/xml",
+                "content-length": "1055",
+                "date": "Wed, 15 Jan 2020 20:13:08 GMT"
+            },
+            "RetryAttempts": 0
+        }
+    }
+}
